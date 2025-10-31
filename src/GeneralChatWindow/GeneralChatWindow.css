@@ -1,0 +1,55 @@
+/* GeneralChatWindow custom styles */
+.general-chat-window-bottom-bar {
+  display: flex;
+  align-items: flex-end;
+  padding: 10px 12px;
+  border-top: 1px solid #2b3340;
+  background: #12161c;
+  min-height: 60px;
+  width: 100%;
+  box-sizing: border-box;
+  gap: 8px;
+  overflow: hidden;
+}
+.general-chat-window-bottom-bar textarea {
+  flex-grow: 6;
+  flex-basis: 0;
+  min-width: 80px;
+  resize: none;
+  border-radius: 8px;
+  border: 1px solid #2b3340;
+  background: #0f141a;
+  color: #e6e6e6;
+  padding: 8px;
+  font-size: 15px;
+  min-height: 40px;
+  max-height: 80px;
+  box-sizing: border-box;
+}
+.general-chat-window-bottom-bar .file-area {
+  flex-grow: 3;
+  flex-basis: 0;
+  min-width: 60px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.general-chat-window-bottom-bar button {
+  flex-grow: 1;
+  flex-basis: 0;
+  min-width: 48px;
+  width: 100%;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 0;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-sizing: border-box;
+}
